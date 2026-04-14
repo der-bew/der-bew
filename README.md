@@ -11,7 +11,7 @@
 </div>
 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FF3670&size=35&center=true&vCenter=true&width=1000&lines=Welcome+to+my+GitHub+profile!;My+name+is+Derbew+Felasman;I'm+Machine+Learning+Engineer+&+Data+Engineer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=FF3670&size=35&center=true&vCenter=true&width=1000&lines=Welcome+to+my+GitHub+profile!;My+name+is+Derbew+Felasman;I'm+AI+Engineer+&+ML+Engineer)](https://git.io/typing-svg)
 
 <h3 align="center">"Talk is cheap. Show me the code"</h3>
 <h4 align="center">- Linus Torvalds -</h4>
@@ -25,9 +25,7 @@
 ![Python](https://img.shields.io/badge/-Python-000?&logo=Python) &nbsp;
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript) &nbsp;
 ![C](https://img.shields.io/badge/-C-000?&logo=C) &nbsp;
-![Java](https://img.shields.io/badge/-Java-000?&logo=Java&logoColor=007396) &nbsp;
 ![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript) &nbsp;
-![C++](https://img.shields.io/badge/-C++-000?&logo=c%2b%2b&logoColor=00599C) &nbsp;
 ![Rust](https://img.shields.io/badge/-Rust-000?&logo=Rust) &nbsp;
 
 #### Development
@@ -48,12 +46,10 @@
 ![PySpark](https://img.shields.io/badge/-PySpark-000?&logo=PySpark) &nbsp;
 ![PyTorch](https://img.shields.io/badge/-PyTorch-000?&logo=PyTorch) &nbsp;
 ![Scikit-Learn](https://img.shields.io/badge/-sklearn-000?&logo=sklearn) &nbsp;
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-000?&logo=TensorFlow) &nbsp;
 
 #### Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white)&nbsp;
-![SQlite](https://img.shields.io/badge/-SQlite-05122A?style=flat&logo=sqlite&logoColor=A8B9CC)&nbsp;
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=green)&nbsp;
 ![Redis](https://img.shields.io/badge/-Redis-000?&logo=Redis) &nbsp;
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)&nbsp;
